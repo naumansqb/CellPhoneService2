@@ -70,7 +70,7 @@ public class CellPhoneApplication {
         CellPhone cellPhone3 = new CellPhone("201-898-3443","Nauman Saqib","Verizon",764828,"IPhone");
         display(cellPhone3);
         cellPhone2.dial(cellPhone3.getPhoneNumber());
-        cellPhone3.dial(cellPhone3);
+        cellPhone3.dial(cellPhone2);
 
     }
 
